@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "gift": "Spotify",
+    "tipo": "Suscripci\u00f3n",
+    "tiempo": "1 mes",
+    "precio": 150,
+    "imagen": "img1"
+  },
+  {
+    "id": 2,
+    "gift": "Netflix",
+    "tipo": "Suscripci\u00f3n",
+    "tiempo": "1 mes",
+    "precio": 200,
+    "imagen": "img2"
+  }
+]
